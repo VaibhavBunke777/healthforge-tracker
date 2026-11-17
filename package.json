@@ -1,0 +1,49 @@
+{
+  "name": "healthforge-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Hostel Food Nutrition & Body Recomposition Dashboard",
+  "type": "module",
+  "scripts": {
+    "start": "node server/startAll.js",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "sync:server": "node server/syncServer.js",
+    "service:install": "./server/install-service.sh",
+    "service:uninstall": "./server/uninstall-service.sh",
+    "cap:sync": "tsc -b && vite build && npx cap sync android",
+    "cap:open": "npx cap open android",
+    "cap:build": "tsc -b && vite build && npx cap copy android",
+    "apk:build": "npm run build && npx cap copy android && cd android && ./gradlew assembleDebug && cp app/build/outputs/apk/debug/app-debug.apk ../HealthForge-debug.apk",
+    "apk:live": "CAP_LIVE=true npx cap copy android && cd android && ./gradlew assembleDebug && cp app/build/outputs/apk/debug/app-debug.apk ../HealthForge-live-debug.apk"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.5.1",
+    "@capacitor/app": "^8.1.1",
+    "@capacitor/core": "^8.5.1",
+    "@capacitor/splash-screen": "^8.0.2",
+    "@capacitor/status-bar": "^8.0.3",
+    "canvas-confetti": "^1.9.4",
+    "dexie": "^4.4.5",
+    "lucide-react": "^1.39.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "recharts": "^3.10.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.1",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@vitejs/plugin-react": "^6.1.0",
+    "autoprefixer": "^10.5.4",
+    "postcss": "^8.5.26",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.2",
+    "vitest": "^4.1.11"
+  }
+}

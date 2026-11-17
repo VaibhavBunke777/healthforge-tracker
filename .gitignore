@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Production Build outputs
+dist/
+dist-ssr/
+build/
+out/
+.next/
+
+# Android & Capacitor outputs
+*.apk
+.gradle/
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Vercel
+.vercel/
+
+# Operating System & IDE
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.vercel
+
+Inbody reports/
+server/data/synced-data.json
+WhatsApp Image*
+Health Tracker Plan.pdf
